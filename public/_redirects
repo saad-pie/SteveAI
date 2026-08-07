@@ -1,0 +1,9 @@
+# Single Page Application (SPA) Routing
+/* /   200
+
+# Force HTTPS for Security and SEO
+http://steve-ai.netlify.app/* https://steve-ai.netlify.app/:splat 301!
+
+# Optional: Redirect old paths to new modules
+/visuals    /image.html    301
+/sculptor   /3d            301

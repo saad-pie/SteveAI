@@ -1,0 +1,16 @@
+# https://steve-ai.netlify.app/robots.txt
+
+# Allow all search engines to crawl the site
+User-agent: *
+Allow: /
+
+# Disallow crawling of system or temporary files
+Disallow: /node_modules/
+Disallow: /dist/
+Disallow: /build/
+Disallow: /.env
+Disallow: /api/
+
+# Host and Sitemap
+Host: https://steve-ai.netlify.app/
+Sitemap: https://steve-ai.netlify.app/sitemap.xml
